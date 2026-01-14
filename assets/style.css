@@ -1,0 +1,14 @@
+@import "./app.css";
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 4rem;
+  background-color: #640fc5;
+}
+nav .sass {
+  text-decoration: none;
+  color: black;
+  font-size: 1.2rem;
+  font-weight: bold;
+}/*# sourceMappingURL=style.css.map */
